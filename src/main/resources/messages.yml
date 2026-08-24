@@ -1,0 +1,46 @@
+# =======================================================================
+#                      LUMINA DROP - MESSAGES (RU)
+#            All messages support MiniMessage gradient syntax
+# =======================================================================
+
+prefix: "<gradient:#ff6a00:#ee0979><b>LuminaDrop</b></gradient> <dark_gray>»</dark_gray> "
+
+# Broadcast announcements
+announcements:
+  warning: "<prefix><yellow>Внимание!</yellow> <tier> <yellow>упадет через <gold><time></gold> сек.!</yellow>"
+  spawned: |
+    
+    <gradient:#ff6a00:#ee0979><bold>══════════════════ [ LUMINA DROP ] ══════════════════</bold></gradient>
+      <gold>⚡ <b>ГЛОБАЛЬНОЕ СОБЫТИЕ:</b></gold> <tier>
+      <aqua>📍 <b>КООРДИНАТЫ:</b></aqua> <hover:show_text:'<green>Нажмите для быстрой телепортации / навигации</green>'><click:run_command:'/luminadrop tp <world> <x> <y> <z>'><gold><u><b>X: <x> | Y: <y> | Z: <z></b></u></gold> <gray>(Мир: <world>)</gray></click></hover>
+      <yellow>⏳ <b>СТАТУС:</b></yellow> <gray>Защита спадет через <gold><b><time> сек.</b></gold></gray>
+      <dark_gray>👉 Кликните по координатам в чате, чтобы найти сундук!</dark_gray>
+    <gradient:#ff6a00:#ee0979><bold>═════════════════════════════════════════════════════</bold></gradient>
+    
+  unlocked: |
+    <prefix><tier> <green><b>РАЗБЛОКИРОВАН!</b></green> <aqua>Координаты: <gold>X: <x>, Y: <y>, Z: <z></gold></aqua> <gray>• Спешите забрать лут!</gray>
+  claimed: |
+    <prefix><gold>Игрок <yellow><b><player></b></yellow> захватил и залутал сокровища <tier> на <aqua>X: <x>, Y: <y>, Z: <z></aqua>!</gold>
+  despawned: "<prefix><gray>Время вышло! <tier> на <yellow>X: <x>, Y: <y>, Z: <z></yellow> <red>исчез в пустоте.</red></gray>"
+
+# Command responses
+commands:
+  no-permission: "<prefix><red>У вас нет прав для выполнения этой команды!</red>"
+  reload-success: "<prefix><green>Конфигурация и лут-таблицы успешно перезагружены за <yellow><ms>ms</yellow>!</green>"
+  spawn-success: "<prefix><green>Аирдроп <tier> успешно сброшен на <yellow><b>X: <x>, Y: <y>, Z: <z></b></yellow>!</green>"
+  unknown-tier: "<prefix><red>Неизвестный тир аирдропа! Доступные тиры: <yellow><tiers></yellow></red>"
+  no-active-drops: "<prefix><gray>В данный момент нет активных аирдропов.</gray>"
+  stopped-all: "<prefix><red>Все активные аирдропы (<count> шт.) были принудительно удалены.</red>"
+  next-drop-time: "<prefix><gray>Следующий автоматический аирдроп упадет через: <gold><time></gold></gray>"
+  help: |
+    <gradient:#ff6a00:#ee0979><bold>────────── [ LuminaDrop Управление ] ──────────</bold></gradient>
+    <yellow>/ldrop spawn <тир> [x] [y] [z]</yellow> <dark_gray>-</dark_gray> <gray>Заспавнить аирдроп</gray>
+    <yellow>/ldrop menu</yellow> <dark_gray>-</dark_gray> <gray>Открыть интерактивное GUI меню тиров</gray>
+    <yellow>/ldrop preview <тир></yellow> <dark_gray>-</dark_gray> <gray>Просмотреть лут конкретного тира</gray>
+    <yellow>/ldrop track</yellow> <dark_gray>-</dark_gray> <gray>Навести компас на ближайший аирдроп</gray>
+    <yellow>/ldrop compass</yellow> <dark_gray>-</dark_gray> <gray>Получить предмет Компас Аирдропов</gray>
+    <yellow>/ldrop stop</yellow> <dark_gray>-</dark_gray> <gray>Удалить все активные аирдропы</gray>
+    <yellow>/ldrop reload</yellow> <dark_gray>-</dark_gray> <gray>Перезагрузить конфиги плагина</gray>
+    <yellow>/ldrop time</yellow> <dark_gray>-</dark_gray> <gray>Узнать время до следующего ивента</gray>
+    <yellow>/ldrop list</yellow> <dark_gray>-</dark_gray> <gray>Список активных аирдропов</gray>
+    <gradient:#ff6a00:#ee0979><bold>───────────────────────────────────────────────</bold></gradient>

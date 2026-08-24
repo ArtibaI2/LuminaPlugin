@@ -1,0 +1,224 @@
+# =======================================================================
+#                           LUMINA DROP - TIERS & LOOT
+# =======================================================================
+
+tiers:
+  # -------------------------------------------------------------
+  # Tier 1: Обычный Метеорит (Common)
+  # -------------------------------------------------------------
+  common:
+    display-name: "<gradient:#a8ff78:#78ffd6><bold>ОБЫЧНЫЙ МЕТЕОРИТ</bold></gradient>"
+    chest-type: "CHEST"
+    particle: "VILLAGER_HAPPY"
+    sound-spawn: "ENTITY_PLAYER_LEVELUP"
+    sound-unlock: "BLOCK_CHEST_OPEN"
+    unlock-time: 30
+    discord-color: 65535
+    hologram-lines:
+      - "<gradient:#a8ff78:#78ffd6>☄ <b>Обычный Метеорит</b> ☄</gradient>"
+      - "<gray>Разблокировка через: <yellow><time></yellow> сек.</gray>"
+      - "<dark_gray>Нажмите ПКМ, чтобы залутать!</dark_gray>"
+    min-items: 3
+    max-items: 6
+    guardians: []
+    loot:
+      - material: "GOLDEN_APPLE"
+        amount-min: 2
+        amount-max: 5
+        chance: 80
+        name: "<yellow>Золотое Яблоко</yellow>"
+      - material: "IRON_INGOT"
+        amount-min: 8
+        amount-max: 16
+        chance: 90
+      - material: "DIAMOND"
+        amount-min: 1
+        amount-max: 3
+        chance: 40
+        name: "<aqua>Чистый Алмаз</aqua>"
+      - material: "EXPERIENCE_BOTTLE"
+        amount-min: 4
+        amount-max: 10
+        chance: 70
+      - material: "BOW"
+        chance: 35
+        name: "<green>Охотничий Лук</green>"
+        enchants:
+          POWER: 2
+          UNBREAKING: 2
+
+  # -------------------------------------------------------------
+  # Tier 2: Редкий Аирдроп (Rare)
+  # -------------------------------------------------------------
+  rare:
+    display-name: "<gradient:#4facfe:#00f2fe><bold>РЕДКИЙ АИРДРОП</bold></gradient>"
+    chest-type: "CHEST"
+    particle: "SOUL_FIRE_FLAME"
+    sound-spawn: "ENTITY_WITHER_SPAWN"
+    sound-unlock: "ENTITY_PLAYER_LEVELUP"
+    unlock-time: 45
+    discord-color: 3394815
+    hologram-lines:
+      - "<gradient:#4facfe:#00f2fe>⚡ <b>Редкий Аирдроп</b> ⚡</gradient>"
+      - "<gray>Разблокировка через: <aqua><time></aqua> сек.</gray>"
+      - "<dark_gray>Сразись за награду!</dark_gray>"
+    min-items: 4
+    max-items: 8
+    guardians:
+      - type: "ZOMBIE"
+        name: "<aqua><b>Страж Аирдропа</b></aqua>"
+        health: 40.0
+        helmet: "DIAMOND_HELMET"
+        chestplate: "IRON_CHESTPLATE"
+        weapon: "DIAMOND_SWORD"
+    loot:
+      - material: "DIAMOND_SWORD"
+        chance: 60
+        name: "<aqua><b>Клинок Ветра</b></aqua>"
+        lore:
+          - "<gray>Редкое оружие, выкованное в шторме.</gray>"
+          - "<dark_purple>★ Качество: Редкое</dark_purple>"
+        enchants:
+          SHARPNESS: 3
+          UNBREAKING: 3
+          FIRE_ASPECT: 1
+      - material: "ENCHANTED_GOLDEN_APPLE"
+        amount-min: 1
+        amount-max: 2
+        chance: 30
+      - material: "NETHERITE_SCRAP"
+        amount-min: 1
+        amount-max: 3
+        chance: 45
+      - material: "ENDER_PEARL"
+        amount-min: 4
+        amount-max: 8
+        chance: 80
+      - material: "TOTEM_OF_UNDYING"
+        amount-min: 1
+        amount-max: 1
+        chance: 35
+
+  # -------------------------------------------------------------
+  # Tier 3: Мифический Груз (Mythic)
+  # -------------------------------------------------------------
+  mythic:
+    display-name: "<gradient:#f857a6:#ff5858><bold>МИФИЧЕСКИЙ ГРУЗ</bold></gradient>"
+    chest-type: "ENDER_CHEST"
+    particle: "DRAGON_BREATH"
+    sound-spawn: "ENTITY_ENDER_DRAGON_GROWL"
+    sound-unlock: "UI_TOAST_CHALLENGE_COMPLETE"
+    unlock-time: 60
+    discord-color: 16726143
+    hologram-lines:
+      - "<gradient:#f857a6:#ff5858>🔥 <b>Мифический Груз</b> 🔥</gradient>"
+      - "<gray>Разблокировка через: <red><time></red> сек.</gray>"
+      - "<yellow>Опасная зона! Защищай позицию!</yellow>"
+    min-items: 5
+    max-items: 9
+    guardians:
+      - type: "WITHER_SKELETON"
+        name: "<red><b>Мифический Берсерк</b></red>"
+        health: 80.0
+        helmet: "NETHERITE_HELMET"
+        chestplate: "NETHERITE_CHESTPLATE"
+        weapon: "NETHERITE_SWORD"
+      - type: "WITHER_SKELETON"
+        name: "<red><b>Мифический Берсерк</b></red>"
+        health: 80.0
+        helmet: "NETHERITE_HELMET"
+        chestplate: "NETHERITE_CHESTPLATE"
+        weapon: "NETHERITE_SWORD"
+    loot:
+      - material: "NETHERITE_INGOT"
+        amount-min: 2
+        amount-max: 4
+        chance: 60
+      - material: "NETHERITE_CHESTPLATE"
+        chance: 40
+        name: "<red><b>Броня Титана</b></red>"
+        lore:
+          - "<gray>Непробиваемая кираса древних воителей.</gray>"
+        enchants:
+          PROTECTION: 4
+          UNBREAKING: 3
+          MENDING: 1
+      - material: "ENCHANTED_GOLDEN_APPLE"
+        amount-min: 2
+        amount-max: 4
+        chance: 60
+      - material: "TOTEM_OF_UNDYING"
+        amount-min: 1
+        amount-max: 2
+        chance: 55
+      - material: "ELYTRA"
+        chance: 20
+        name: "<gold><b>Крылья Феникса</b></gold>"
+        enchants:
+          UNBREAKING: 3
+          MENDING: 1
+
+  # -------------------------------------------------------------
+  # Tier 4: Небесный Артефакт (Celestial)
+  # -------------------------------------------------------------
+  celestial:
+    display-name: "<gradient:#f9d423:#ff4e50><bold>НЕБЕСНЫЙ АРТЕФАКТ</bold></gradient>"
+    chest-type: "ENDER_CHEST"
+    particle: "END_ROD"
+    sound-spawn: "UI_TOAST_CHALLENGE_COMPLETE"
+    sound-unlock: "ENTITY_GENERIC_EXPLODE"
+    unlock-time: 90
+    discord-color: 16766720
+    hologram-lines:
+      - "<gradient:#f9d423:#ff4e50>⭐ <b>НЕБЕСНЫЙ АРТЕФАКТ</b> ⭐</gradient>"
+      - "<gray>Разблокировка через: <gold><time></gold> сек.</gray>"
+      - "<red><b>Глобальный ивент! Главный приз!</b></red>"
+    min-items: 6
+    max-items: 12
+    guardians:
+      - type: "PIGLIN_BRUTE"
+        name: "<gold><b>Небесный Чемпион [Босс]</b></gold>"
+        health: 150.0
+        helmet: "NETHERITE_HELMET"
+        chestplate: "NETHERITE_CHESTPLATE"
+        leggings: "NETHERITE_LEGGINGS"
+        boots: "NETHERITE_BOOTS"
+        weapon: "NETHERITE_AXE"
+      - type: "BLAZE"
+        name: "<yellow><b>Огненный Элементаль</b></yellow>"
+        health: 60.0
+      - type: "BLAZE"
+        name: "<yellow><b>Огненный Элементаль</b></yellow>"
+        health: 60.0
+    loot:
+      - material: "NETHERITE_SWORD"
+        chance: 70
+        name: "<gradient:#ffe259:#ffa751><b>Меч Звездного Света</b></gradient>"
+        lore:
+          - "<gray>Оружие богов, сокрушающее миры.</gray>"
+          - "<yellow>★ Тир: Celestial Legendary</yellow>"
+        enchants:
+          SHARPNESS: 5
+          UNBREAKING: 3
+          FIRE_ASPECT: 2
+          LOOTING: 3
+      - material: "ENCHANTED_GOLDEN_APPLE"
+        amount-min: 4
+        amount-max: 8
+        chance: 80
+      - material: "TOTEM_OF_UNDYING"
+        amount-min: 2
+        amount-max: 3
+        chance: 80
+      - material: "NETHERITE_BLOCK"
+        amount-min: 1
+        amount-max: 2
+        chance: 40
+      - material: "TRIDENT"
+        chance: 35
+        name: "<aqua><b>Трезубец Посейдона</b></aqua>"
+        enchants:
+          IMPALING: 5
+          LOYALTY: 3
+          UNBREAKING: 3
+          MENDING: 1

@@ -1,0 +1,83 @@
+# =======================================================================
+#                           LUMINA DROP v1.0.0
+#        Next-Gen AirDrop & Server Events Plugin (Display Entities + Folia)
+# =======================================================================
+
+# General plugin settings
+settings:
+  # Check for updates on startup
+  check-updates: true
+  # Language file to use (messages.yml)
+  language: "ru"
+  # Enable debug messages in console
+  debug: false
+
+# Automatic event drop scheduler
+auto-event:
+  # Enable automatic periodic airdrops
+  enabled: true
+  # Interval in seconds between drops (1800 = 30 minutes)
+  interval: 1800
+  # Minimum online players required for auto-drop to trigger
+  min-players: 1
+  # Announcement warnings before drop falls (in seconds)
+  broadcast-warnings: [300, 120, 60, 30, 10, 5]
+  # Random tier selection for auto drops (tier_name: weight)
+  tiers:
+    common: 50
+    rare: 30
+    mythic: 15
+    celestial: 5
+
+# Drop location finder settings
+spawn-location:
+  # Worlds where airdrops can spawn
+  allowed-worlds:
+    - "world"
+  # Minimum and maximum X/Z coordinates from center (0, 0)
+  min-radius: 100
+  max-radius: 1500
+  # Avoid spawning in liquid (water, lava)
+  avoid-liquids: true
+  # Avoid spawning inside protected regions / leaves
+  avoid-leaves: true
+  # Fall height: blocks above ground where the airdrop beacon starts falling
+  fall-height: 40
+
+# Visual Effects & Display Entities
+visuals:
+  # Use modern Minecraft 1.19.4+ TextDisplay entities for floating holograms (Zero Lag)
+  use-display-entities: true
+  # Billboard mode for text display: CENTER, FIXED, HORIZONTAL, VERTICAL
+  billboard-mode: "CENTER"
+  # Background color of the hologram (ARGB format in hex, e.g. 40000000 = transparent dark)
+  hologram-background: "40000000"
+  # Scale of the floating hologram text (1.0 = normal)
+  hologram-scale: 1.1
+  # Enable continuous glowing particle beacon pillar to the sky
+  particle-beacon: true
+  # Beacon particle type: END_ROD, FLAME, SOUL_FIRE_FLAME, CHERRY_LEAVES, PORTAL, GLOW
+  beacon-particle: "END_ROD"
+  # Play epic sound chords when the chest unlocks or lands
+  enable-sounds: true
+
+# Chest and claiming mechanics
+mechanics:
+  # Time in seconds players must wait before the airdrop unlocks after landing
+  unlock-countdown: 60
+  # Time in seconds before an unclaimed airdrop despawns (600 = 10 minutes)
+  despawn-time: 600
+  # Remove chest block automatically when emptied by a player
+  auto-remove-on-empty: true
+  # Launch celebratory fireworks when a player claims the chest
+  fireworks-on-claim: true
+  # Protect the chest block from explosions (TNT, Creeper, Wither)
+  prevent-explosions: true
+
+# Discord Webhook Integration
+discord:
+  enabled: true
+  webhook-url: "https://discord.com/api/webhooks/YOUR_WEBHOOK_URL"
+  username: "LuminaDrop Events"
+  avatar-url: "https://i.imgur.com/8QxW5Zg.png"
+  embed-title: "☄️ Глобальное событие: %tier%"

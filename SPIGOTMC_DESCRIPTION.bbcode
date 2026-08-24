@@ -1,0 +1,104 @@
+[CENTER]
+[IMG]https://img.shields.io/badge/Minecraft-1.20.x%20--%201.21.4-brightgreen?style=for-the-badge&logo=minecraft[/IMG]
+[IMG]https://img.shields.io/badge/Java-21+-orange?style=for-the-badge&logo=openjdk[/IMG]
+[IMG]https://img.shields.io/badge/Platform-Paper%20|%20Purpur%20|%20Folia-blue?style=for-the-badge[/IMG]
+[IMG]https://img.shields.io/badge/License-MIT-green?style=for-the-badge[/IMG]
+
+[SIZE=6][B][COLOR=#ff6a00]☄️ LuminaDrop[/COLOR] [COLOR=#ee0979]• Next-Gen Server Events & AirDrops[/COLOR][/B][/SIZE]
+[SIZE=4][COLOR=#7f8c8d]High-performance AirDrop & event plugin with Display Entities, Lockpicking QTE, MiniMessage & Folia Multi-Threading![/COLOR][/SIZE]
+[/CENTER]
+
+[HR][/HR]
+
+[SIZE=5][B]✨ Key Features[/B][/SIZE]
+[LIST]
+[*][B][COLOR=#2ecc71]Zero-Lag Display Entities:[/COLOR][/B] Holograms and countdown timers are powered natively by Minecraft 1.19.4+ [B]TextDisplay[/B] entities. No more laggy ArmorStands!
+[*][B][COLOR=#f39c12]Lockpicking QTE Mini-Game:[/COLOR][/B] Players don't just wait for the timer — they can right-click the locked chest to play an interactive lockpicking reaction game to crack the container instantly!
+[*][B][COLOR=#3498db]Folia & Paper Multi-Threading:[/COLOR][/B] Built with a custom Regionized Universal Scheduler ensuring seamless performance on both Folia and standard Paper servers.
+[*][B][COLOR=#9b59b6]Boss Guardians & Protectors:[/COLOR][/B] High-tier airdrops (Mythic & Celestial) automatically spawn custom armored boss mobs (Berserkers, Fire Elementals, Celestial Champion).
+[*][B][COLOR=#e74c3c]Universal Containers Support:[/COLOR][/B] 100% flawless support for regular Chests, EnderChests, and Barrels through an isolated shared virtual inventory.
+[*][B][COLOR=#1abc9c]Interactive GUI Hub (/ldrop menu):[/COLOR][/B] Fullscreen neon interface for tier selection, server event statistics, and live loot preview.
+[*][B][COLOR=#34495e]Compass Tracker (/ldrop track):[/COLOR][/B] Automatically points player compasses to the nearest drop with a live distance counter in the Action Bar.
+[*][B][COLOR=#5865F2]Discord Webhook Alerts:[/COLOR][/B] Asynchronous rich embed notifications sent to your Discord channel when an airdrop lands or is looted.
+[*][B][COLOR=#f1c40f]MiniMessage & HEX Gradients:[/COLOR][/B] Modern text formatting, hover actions, and clickable coordinates in chat.
+[/LIST]
+
+[HR][/HR]
+
+[SIZE=5][B]📦 Out-of-the-Box Airdrop Tiers[/B][/SIZE]
+[LIST]
+[*][B][COLOR=#2ecc71]🟢 Common (Обычный Метеорит):[/COLOR][/B] Regular chest with starter diamonds, iron, golden apples, and enchanted bows.
+[*][B][COLOR=#3498db]🔵 Rare (Редкий Аирдроп):[/COLOR][/B] Protected by an armored Zombie Guardian. Drops Wind Blades, netherite scrap, totems of undying.
+[*][B][COLOR=#9b59b6]🟣 Mythic (Мифический Груз):[/COLOR][/B] Protected by 2x Netherite Berserkers. Drops Titan Armor, Elytras, Netherite ingots.
+[*][B][COLOR=#f1c40f]🟡 Celestial (Небесный Артефакт):[/COLOR][/B] Protected by the Celestial Champion Boss & Fire Elementals. Drops the Legendary Star Sword & Trident of Poseidon.
+[/LIST]
+
+[HR][/HR]
+
+[SIZE=5][B]⌨️ Commands & Permissions[/B][/SIZE]
+[TABLE]
+[TR]
+[TH]Command[/TH]
+[TH]Description[/TH]
+[TH]Permission[/TH]
+[/TR]
+[TR]
+[TD][B]/ldrop menu[/B][/TD]
+[TD]Open interactive GUI Hub and tier selector[/TD]
+[TD][COLOR=#e74c3c]luminadrop.admin[/COLOR][/TD]
+[/TR]
+[TR]
+[TD][B]/ldrop preview <tier>[/B][/TD]
+[TD]Preview loot table and chances for specific tier[/TD]
+[TD][COLOR=#e74c3c]luminadrop.admin[/COLOR][/TD]
+[/TR]
+[TR]
+[TD][B]/ldrop spawn <tier> [x] [y] [z][/B][/TD]
+[TD]Spawn airdrop at current position or coordinates[/TD]
+[TD][COLOR=#e74c3c]luminadrop.admin[/COLOR][/TD]
+[/TR]
+[TR]
+[TD][B]/ldrop track[/B][/TD]
+[TD]Point compass towards the nearest active airdrop[/TD]
+[TD][COLOR=#e74c3c]luminadrop.admin[/COLOR][/TD]
+[/TR]
+[TR]
+[TD][B]/ldrop compass[/B][/TD]
+[TD]Give player an airdrop tracker compass[/TD]
+[TD][COLOR=#e74c3c]luminadrop.admin[/COLOR][/TD]
+[/TR]
+[TR]
+[TD][B]/ldrop stop[/B][/TD]
+[TD]Safely remove all active airdrops and mobs[/TD]
+[TD][COLOR=#e74c3c]luminadrop.admin[/COLOR][/TD]
+[/TR]
+[TR]
+[TD][B]/ldrop reload[/B][/TD]
+[TD]Reload all configs and loot tables without restart[/TD]
+[TD][COLOR=#e74c3c]luminadrop.admin[/COLOR][/TD]
+[/TR]
+[TR]
+[TD][B]/ldrop time[/B][/TD]
+[TD]Check remaining time until next automatic event[/TD]
+[TD][COLOR=#e74c3c]luminadrop.admin[/COLOR][/TD]
+[/TR]
+[TR]
+[TD][B]/ldrop list[/B][/TD]
+[TD]List all currently active airdrops and coordinates[/TD]
+[TD][COLOR=#e74c3c]luminadrop.admin[/COLOR][/TD]
+[/TR]
+[/TABLE]
+
+[HR][/HR]
+
+[SIZE=5][B]🛠️ Installation[/B][/SIZE]
+[LIST=1]
+[*]Download [B]LuminaDrop.jar[/B].
+[*]Place it into the [B]plugins/[/B] folder of your Paper, Purpur, or Folia server (1.20.x – 1.21.4).
+[*]Restart your server.
+[*]Customize [B]config.yml[/B], [B]drops.yml[/B], and [B]messages.yml[/B] as desired!
+[/LIST]
+
+[CENTER]
+[SIZE=3][COLOR=#95a5a6]Open Source Under MIT License • Made with ❤️ for the Minecraft Community[/COLOR][/SIZE]
+[/CENTER]
