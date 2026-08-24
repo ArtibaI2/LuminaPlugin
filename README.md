@@ -60,7 +60,7 @@
 
 ## 🛠️ Установка
 
-1. Скачайте последний `.jar` файл со страницы [Releases](https://github.com/your-username/LuminaDrop/releases) или [Modrinth](https://modrinth.com/plugin/luminadrop).
+1. Скачайте последний `.jar` файл со страницы [Releases](https://github.com/ArtibaI2/LuminaPlugin/releases).
 2. Поместите файл в папку `plugins/` вашего сервера (Paper, Purpur или Folia 1.20.x – 1.21.4).
 3. Перезапустите сервер.
 4. Настройте `config.yml`, `drops.yml` и `messages.yml` под стилистику вашего сервера.

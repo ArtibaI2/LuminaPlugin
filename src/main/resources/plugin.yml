@@ -3,9 +3,9 @@ version: 1.0.0
 main: dev.luminadrop.LuminaDrop
 api-version: '1.21'
 folia-supported: true
-author: LuminaDev
-description: Next-Gen AirDrop & Server Events Plugin with Display Entities, MiniMessage, and Folia support.
-website: https://modrinth.com/plugin/luminadrop
+author: Sa1r0n
+description: Next-Gen AirDrop & Server Events Plugin with Display Entities, Lockpicking QTE, and Folia support.
+website: https://github.com/ArtibaI2/LuminaPlugin
 
 commands:
   luminadrop:
